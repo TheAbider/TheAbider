@@ -1,7 +1,4 @@
 <p align="center">
-  <img src=".github/assets/banner.png" alt="TheAbider" width="100%">
-</p>
-<p align="center">
   <strong>Mostly things I needed and couldn't find.</strong>
 </p>
 <p align="center">
