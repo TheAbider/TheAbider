@@ -25,3 +25,12 @@
   <a href="https://github.com/TheAbider/Voltire"><img src=".github/assets/cards/voltire.png" width="412" alt="Voltire: Can a tire sensor run without a battery? A model that does the math."></a>
   <a href="https://github.com/TheAbider/Z840GPUPower"><img src=".github/assets/cards/z840gpupower.png" width="412" alt="Z840 GPU Power: A fourth 6-pin GPU lead for the HP Z840, pin by pin."></a>
 </p>
+
+## In the Works
+
+<p align="center">
+  Not done yet. Look around, but don't rely on it.
+</p>
+<p align="center">
+  <a href="https://github.com/TheAbider/QuickPRS"><img src=".github/assets/cards/quickprs.png" width="412" alt="QuickPRS: Builds setup files for Harris XG-100P radios from RadioReference. A proof of concept."></a>
+</p>
